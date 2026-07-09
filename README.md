@@ -15,7 +15,8 @@ A Python desktop application for scanning nearby Wi-Fi networks, detecting secur
 
 ## Screenshots
 
-> Add screenshots here
+> <img width="950" height="548" alt="image" src="https://github.com/user-attachments/assets/cb344f52-507e-47c4-913f-58e96514f79b" />
+
 
 ## Requirements
 
